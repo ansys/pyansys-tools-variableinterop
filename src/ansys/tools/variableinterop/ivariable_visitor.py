@@ -158,7 +158,7 @@ class IVariableValueVisitor(ABC, Generic[T]):
     @abstractmethod
     def visit_real_array(self, value: RealArrayValue) -> T:
         """
-        Method that is called if the `:meth:`IVariableValue.accept()` method is called
+        Method that is called if the :meth:`IVariableValue.accept()` method is called
         on a ``RealArrayValue`` type.
 
         Parameters
