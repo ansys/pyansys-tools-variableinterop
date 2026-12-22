@@ -86,12 +86,12 @@ class VariableValueToJsonVisitor(IVariableValueVisitor):
 
     @overrides
     def visit_boolean_array(self, value: BooleanArrayValue) -> Any:
-        np_list: list[numpy.bool] = value.tolist()  # here just so mpy can figure this out
+        np_list: list[numpy.bool] = value.tolist()  # here just so mypy can figure this out
         return value.to_api_string()
 
     @overrides
     def visit_string_array(self, value: StringArrayValue) -> Any:
-        np_list: list[numpy.str_] = value.tolist()  # here just so mpy can figure this out
+        np_list: list[numpy.str_] = value.tolist()  # here just so mypy can figure this out
         return value.to_api_string()
 
     @overrides

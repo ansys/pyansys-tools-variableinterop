@@ -146,7 +146,7 @@ class IVariableMetadataVisitor(ABC, Generic[T]):
     def visit_integer_array(self, metadata: IntegerArrayMetadata) -> T:
         """
         Method that is called if the ``IVariableValue.accept()`` method is called on an
-        ``IntegerArrayMetaData`` type.
+        ``IntegerArrayMetadata`` type.
 
         Parameters
         ----------
@@ -164,12 +164,12 @@ class IVariableMetadataVisitor(ABC, Generic[T]):
     def visit_real_array(self, metadata: RealArrayMetadata) -> T:
         """
         Method that is called if the ``IVariableValue.accept()`` method is called on a
-        ``RealArrayMetaData`` type.
+        ``RealArrayMetadata`` type.
 
         Parameters
         ----------
         metadata : RealArrayMetadata
-            ``RealArrayMetaData`` type to visit.
+            ``RealArrayMetadata`` type to visit.
 
         Returns
         -------
@@ -182,12 +182,12 @@ class IVariableMetadataVisitor(ABC, Generic[T]):
     def visit_boolean_array(self, metadata: BooleanArrayMetadata) -> T:
         """
         Method that is called if the ``IVariableValue.accept()`` method is called on a
-        ``BooleanArrayMetaData`` type.
+        ``BooleanArrayMetadata`` type.
 
         Parameters
         ----------
         metadata : BooleanArrayMetadata
-            ``BooleanArrayMetaData`` type to visit.
+            ``BooleanArrayMetadata`` type to visit.
 
         Returns
         -------
@@ -200,12 +200,12 @@ class IVariableMetadataVisitor(ABC, Generic[T]):
     def visit_string_array(self, metadata: StringArrayMetadata) -> T:
         """
         Method that is called if the ``IVariableValue.accept()`` method is called on a
-        ``StringArrayMetaData`` type.
+        ``StringArrayMetadata`` type.
 
         Parameters
         ----------
         metadata : StringArrayMetadata
-            ``StringArrayMetaData`` type to visit.
+            ``StringArrayMetadata`` type to visit.
 
         Returns
         -------
@@ -218,7 +218,7 @@ class IVariableMetadataVisitor(ABC, Generic[T]):
     def visit_file_array(self, metadata: FileArrayMetadata) -> T:
         """
         Method that is called if the ``IVariableValue.accept()`` method is called on a
-        ``FileArrayMetadata``` type.
+        ``FileArrayMetadata`` type.
 
         Parameters
         ----------
